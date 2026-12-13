@@ -76,15 +76,15 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 | Parameter | Value |
 |---|---|
-| Resonant frequency, f_r | ______ GHz |
-| Dielectric constant, ε_r | ______ (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
-| Substrate height, h | ______ mm |
-| Patch width, W | ______ mm |
-| Patch length, L | ______ mm |
-| Ground plane dimensions, L_g × W_g | ______ mm |
-| Feed type | Microstrip inset feed / Coaxial probe feed |
-| Feed line width (50 Ω) | ______ mm |
-| Feed point / inset depth | ______ mm |
+| Resonant frequency, f_r | 2.4 GHz |
+| Dielectric constant, ε_r | 4.4(e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
+| Substrate height, h | 1.6 mm |
+| Patch width, W | 38.04 mm |
+| Patch length, L | 29.44 mm |
+| Ground plane dimensions, L_g × W_g | 39.04 mm x 47.64mm |
+| Feed type | Microstrip inset feed  |
+| Feed line width (50 Ω) | 3.06mm |
+| Feed point / inset depth | 10 mm |
 
 ---
 
@@ -120,21 +120,19 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Observations
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="503" height="368" alt="image" src="https://github.com/user-attachments/assets/be0aff58-f0cc-409a-bc36-4dedcc694565" />
+
 
 
 
 ### Graphs
 
 
-* S11 vs frequency
-*(Include your own graph)*
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a88a1170-0dfc-45d1-b7a0-cf79bd7c3d1b" />
 
-* VSWR vs frequency
-*(Include your own graph)*
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d84d159e-e5e6-4c3e-b469-bfeec3cfa436" />
 
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+
 
 
 ---
@@ -149,16 +147,16 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+Resonant Frequency = 2.4GHz  
 
-Return loss = dB
+Return loss = -24dB
 
-VSWR = 
+VSWR = 1.14
 
-Gain = 
+Gain =3.2 dBi 
 
 
 ## Conclusion
 
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A rectangular microstrip patch antenna was designed and simulated at 2.4 GHz using Ansys HFSS.
 
